@@ -34,7 +34,7 @@
     "@types/lodash.kebabcase": "^4.1.9",
     "@types/react": "^19.3.0",
     "@typescript-eslint/parser": "^8.5.0",
-    "astro-eslint-parser": "^1.0.3",
+    "astro-eslint-parser": "^3.0.0",
     "autoprefixer": "^10.6.1",
     "eslint": "^9.10.0",
     "eslint-plugin-astro": "^1.2.4",
